@@ -4,9 +4,11 @@
 
 Chat Memo lets you **automatically save, back up, sync, search, and export** your AI conversations from ChatGPT, Claude, Gemini, DeepSeek, Codex, Claude Code, and more—keeping images, LaTeX equations, code blocks, and tables intact on your own computer (**98% lighter**, 1 GB → under 20 MB). Whenever you switch models or tools, connect via **MCP** so any authorized AI can recall your past chats and pick up right where you left off.
 
-[Website](https://chatmemo.ai/en/) · [Download Desktop & Extension](https://chatmemo.ai/en/downloads) · [Chrome Web Store](https://chromewebstore.google.com/detail/chat-memo-auto-save-ai-ch/memnnheiikbfdcobfkghhfihnegkfici) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cfmmkmfimmmfikomegalpmgookideojo) · [Updates](https://chatmemo.ai/en/updates) · [Pricing](https://chatmemo.ai/en/pricing) · [简体中文](#简体中文)
+[Website](https://chatmemo.ai/en/) · [Download Desktop & Extension](https://chatmemo.ai/en/downloads) · [Chrome Web Store](https://chromewebstore.google.com/detail/chat-memo-auto-save-ai-ch/memnnheiikbfdcobfkghhfihnegkfici) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cfmmkmfimmmfikomegalpmgookideojo) · [Blog](https://chatmemo.ai/en/blog) · [Updates](https://chatmemo.ai/en/updates) · [Pricing](https://chatmemo.ai/en/pricing) · [简体中文](#简体中文)
 
 > Featured by Google on Chrome Web Store · Used by 20,000+ AI power users · Free core features (save, search, import & export with no chat limit)
+
+**Latest:** [Chat Memo: Auto-Save Every AI Chat, Let Every AI Share Your Memory](https://chatmemo.ai/en/blog/auto-save-ai-chats-shared-memory) — read the full launch post and watch the 81s launch film.
 
 ---
 
@@ -62,7 +64,7 @@ Chat Memo lets you **automatically save, back up, sync, search, and export** you
 
 - [Browser Extension Privacy Policy](PRIVACY_POLICY.md)
 - [Desktop & AI Integration Privacy Policy](https://chatmemo.ai/en/desktop/privacy)
-- [Website](https://chatmemo.ai/en/) · [Updates](https://chatmemo.ai/en/updates) · [Feedback](https://chatmemo.ai/feedback)
+- [Website](https://chatmemo.ai/en/) · [Blog](https://chatmemo.ai/en/blog) · [Updates](https://chatmemo.ai/en/updates) · [Feedback](https://chatmemo.ai/feedback)
 
 ---
 
@@ -72,7 +74,9 @@ Chat Memo lets you **automatically save, back up, sync, search, and export** you
 
 Chat Memo 是你的私密跨 AI 记忆中枢，支持将你在 **18+ 网页与本机 AI**（ChatGPT、Claude、Gemini、DeepSeek、豆包、Codex、Claude Code 等）的聊天记录**自动保存、实时同步、全文秒搜并随时导出备份**。所有原文、代码、LaTeX 公式与原图 100% 留在本机且**省 98% 硬盘空间**（1 GB 原始记录不到 20 MB），还可通过 **MCP** 让任意授权 AI 主动回忆历史上下文，换平台也能无缝续聊。
 
-[中文官网](https://chatmemo.ai/zh-CN/) · [下载桌面端与插件](https://chatmemo.ai/zh-CN/downloads) · [更新日志](https://chatmemo.ai/zh-CN/updates) · [定价说明](https://chatmemo.ai/zh-CN/pricing)
+[中文官网](https://chatmemo.ai/zh-CN/) · [下载桌面端与插件](https://chatmemo.ai/zh-CN/downloads) · [官方博客](https://chatmemo.ai/zh-CN/blog) · [更新日志](https://chatmemo.ai/zh-CN/updates) · [定价说明](https://chatmemo.ai/zh-CN/pricing)
+
+**最新发布：** [Chat Memo：自动保存 AI 对话，让所有 AI 共享记忆](https://chatmemo.ai/zh-CN/blog/auto-save-ai-chats-shared-memory)（完整产品发布说明与官方宣传片）。
 
 ### 核心能力
 
