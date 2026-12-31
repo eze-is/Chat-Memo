@@ -17,17 +17,17 @@ With Chat Memo Pro, you can ask Claude to pick up where you left off in ChatGPT,
 
 ## Product Previews
 
-**Desktop App**
+**Desktop App & Cross-AI Memory**
 
-<a href="assets/desktop-overview-en.png"><img src="assets/desktop-overview-en.png" width="49%" alt="Saved AI conversations and recent activity in Chat Memo Desktop" align="top"></a>
-<a href="assets/desktop-offline-search-en.png"><img src="assets/desktop-offline-search-en.png" width="49%" alt="Searching saved conversations from ChatGPT, Claude Code, Gemini, and DeepSeek" align="top"></a>
+<a href="assets/desktop-overview-en.png"><img src="assets/desktop-overview-en.png" width="49%" alt="Chat Memo Desktop overview showing saved AI chats, cross-AI context requests, and recent activity" align="top"></a>
+<a href="assets/desktop-offline-search-en.png"><img src="assets/desktop-offline-search-en.png" width="49%" alt="Offline full-text search across saved conversations from ChatGPT, Claude Code, Gemini, and DeepSeek" align="top"></a>
 
-<a href="assets/desktop-connections-en.png"><img src="assets/desktop-connections-en.png" width="49%" alt="Connecting the browser extension, Codex, and Claude Code to Chat Memo Desktop" align="top"></a>
-<a href="assets/cross-ai-mcp-handoff-en.png"><img src="assets/cross-ai-mcp-handoff-en.png" width="49%" alt="Codex finding earlier discussions from Claude Code and DeepSeek" align="top"></a>
+<a href="assets/desktop-connections-en.png"><img src="assets/desktop-connections-en.png" width="49%" alt="One-click local backup for Codex, Claude Code, Antigravity, Grok Bot, and the paired browser extension" align="top"></a>
+<a href="assets/cross-ai-mcp-handoff-en.png"><img src="assets/cross-ai-mcp-handoff-en.png" width="49%" alt="Cross-AI shared memory via MCP recalling earlier discussions from multiple AIs in one workflow" align="top"></a>
 
 **Browser Extension**
 
-<a href="assets/extension-claude-sidebar-en.png"><img src="assets/extension-claude-sidebar-en.png" width="100%" alt="Chat Memo saving a Claude conversation in the browser sidebar" align="top"></a>
+<a href="assets/browser-extension-en.png"><img src="assets/browser-extension-en.png" width="100%" alt="Chat Memo Chrome and Edge extension auto-saving a ChatGPT conversation with images, LaTeX equations, and tables" align="top"></a>
 
 ---
 
